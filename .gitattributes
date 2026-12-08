@@ -1,0 +1,3 @@
+native-source/runtime/**/*.c linguist-language=C linguist-detectable=true
+native-source/graphics/**/*.cpp linguist-language=C++ linguist-detectable=true
+native-source/android/**/*.java linguist-language=Java linguist-detectable=true
