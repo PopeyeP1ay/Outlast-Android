@@ -1,0 +1,94 @@
+{
+  "frame_samples": 36,
+  "median_sampled_fps": 14.25,
+  "highest_sampled_fps": 24.15,
+  "median_render_thread_cpu_ms": 48.43,
+  "median_present_ms": 0.32,
+  "texture_fallbacks": 559,
+  "audio_reports": 181,
+  "audio_reported_shortages": 10,
+  "audio_missing_frames": 6269,
+  "median_audio_queue_ms": 74.63,
+  "top_sampled_guest_pcs": [
+    [
+      "010c2a6d",
+      42
+    ],
+    [
+      "010fd78b",
+      38
+    ],
+    [
+      "010dc7f0",
+      37
+    ],
+    [
+      "010faf7e",
+      36
+    ],
+    [
+      "00fd15ae",
+      36
+    ],
+    [
+      "010fad41",
+      35
+    ],
+    [
+      "01116b13",
+      34
+    ],
+    [
+      "010e037d",
+      32
+    ],
+    [
+      "01434e02",
+      31
+    ],
+    [
+      "01117924",
+      31
+    ],
+    [
+      "010fdad1",
+      28
+    ],
+    [
+      "00bd64c2",
+      28
+    ],
+    [
+      "010fb04e",
+      27
+    ],
+    [
+      "01103754",
+      27
+    ],
+    [
+      "010fd9f2",
+      25
+    ],
+    [
+      "010fb583",
+      23
+    ],
+    [
+      "0111718c",
+      23
+    ],
+    [
+      "01118639",
+      23
+    ],
+    [
+      "010fb6a0",
+      22
+    ],
+    [
+      "010e02d8",
+      22
+    ]
+  ]
+}

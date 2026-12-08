@@ -1,0 +1,3 @@
+# Historical checkpoint build recipes
+
+These are selected original integration/build scripts, not generated game engine sources. They document the verified checkpoint process (DXVK048–050) and attempted icon update (DXVK051). They refer to a pre-existing private Windows/WSL development tree and earlier helper scripts not included here. See BUILD-WORKFLOW.md for prerequisites and verification. The signing arguments were changed to use local environment variables rather than literal passwords; the edited copies pass Python syntax checks, but native builds using these public copies have not been performed. Do not run them blindly or assume the repository can build an APK by itself. The full local dependency tree is not distributed here.
