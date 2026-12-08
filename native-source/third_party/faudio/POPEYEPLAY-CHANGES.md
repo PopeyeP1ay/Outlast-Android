@@ -1,0 +1,1 @@
+These are modified FAudio checkpoint files, not pristine upstream code. Changes include independent PCM production and queueing, along with associated state and timing changes. Preserve the original license and copyright notices. The full upstream library and its dependencies are needed to compile.

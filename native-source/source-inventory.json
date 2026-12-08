@@ -1,0 +1,135 @@
+{
+  "checkpoint": "DXVK050 inherited sources; not a complete link closure",
+  "files": [
+    {
+      "file": "runtime/dxvk045/imports.c",
+      "origin": "OutlastAndroid/DXVK045/imports.c",
+      "sha256": "64a8c6f2df1debc6e3eaf07786f997f18cbf3a1431ff9357b6072c8344e55b83",
+      "bytes": 36341
+    },
+    {
+      "file": "runtime/dxvk045/audio029.h",
+      "origin": "OutlastAndroid/DXVK045/audio029.h",
+      "sha256": "2db0ac426645bf598e4add9ae698803571de1dfc108cc7f1c52dad095facae85",
+      "bytes": 25522
+    },
+    {
+      "file": "runtime/dxvk045/audio036_callbacks.h",
+      "origin": "OutlastAndroid/DXVK045/audio036_callbacks.h",
+      "sha256": "cf727f640c7dc936b76b0ab975a5945603860e739e8f6790c4574c3c6176d494",
+      "bytes": 6362
+    },
+    {
+      "file": "runtime/dxvk045/dispatch038.h",
+      "origin": "OutlastAndroid/DXVK045/dispatch038.h",
+      "sha256": "6d515bda6c0863c3c92aca1a59a549ab436ea30036b7f075d82c7fb1c29afc8b",
+      "bytes": 7660
+    },
+    {
+      "file": "runtime/dxvk045/effect038.h",
+      "origin": "OutlastAndroid/DXVK045/effect038.h",
+      "sha256": "175a571f07df032037a485e3ad0a53379d98915c78c3aa875f2103ffae704f20",
+      "bytes": 5698
+    },
+    {
+      "file": "runtime/dxvk045/di274.h",
+      "origin": "OutlastAndroid/DXVK045/di274.h",
+      "sha256": "307864df02e0c6582c43684a5df41dc1257f913e0275bb586a837606fd27013a",
+      "bytes": 10159
+    },
+    {
+      "file": "runtime/dxvk045/key282.h",
+      "origin": "OutlastAndroid/DXVK045/key282.h",
+      "sha256": "f601649bc40c2efc78b41f46dbb85ba5d06b215ceae107b504d5e54944d0f90f",
+      "bytes": 1611
+    },
+    {
+      "file": "runtime/dxvk045/window328.h",
+      "origin": "OutlastAndroid/DXVK045/window328.h",
+      "sha256": "e6426a055eeb0b3622a6a0881a6a3017a0d65da8235f0dc9c094b406ddec3949",
+      "bytes": 16294
+    },
+    {
+      "file": "runtime/dxvk045/Outlast-DIMouse327.h",
+      "origin": "OutlastAndroid/DXVK045/Outlast-DIMouse327.h",
+      "sha256": "249f5d212ef968b51668bd6fc2bd361ba00446de058831971c4e7e1a35fdb026",
+      "bytes": 5474
+    },
+    {
+      "file": "runtime/dxvk045/d3d9.c",
+      "origin": "OutlastAndroid/DXVK045/d3d9.c",
+      "sha256": "ceeeae2dd80f3992f77897b48f6dff950147112da1393c89eb38ef24b5d6ae91",
+      "bytes": 64021
+    },
+    {
+      "file": "graphics/dxvk023/dxvk_render.cpp",
+      "origin": "OutlastNativeVulkan/Build/DXVK023/dxvk_render.cpp",
+      "sha256": "a170668d14921f838dcb39a60650f1e3453285cf9d0c43b6cc75f32a12bea2ce",
+      "bytes": 31966
+    },
+    {
+      "file": "graphics/dxvk023/cursor280.h",
+      "origin": "OutlastNativeVulkan/Build/DXVK023/cursor280.h",
+      "sha256": "b2c6df01db2f0415e5b7358593d3402a7a4e9cbf8e280ba5fbb0b5cea83fef93",
+      "bytes": 3371
+    },
+    {
+      "file": "android/src/local/outlast/dev/MainActivity.java",
+      "origin": "OutlastAndroid/DXVK043-HUD/src/local/outlast/dev/MainActivity.java",
+      "sha256": "62269e644cd95f15762a401d20e8044e2f4bf3fdba19cec81a09f4b2960ab0a5",
+      "bytes": 45723
+    },
+    {
+      "file": "android/src/local/outlast/dev/LauncherConfig.java",
+      "origin": "OutlastAndroid/DXVK043-HUD/src/local/outlast/dev/LauncherConfig.java",
+      "sha256": "0c820c70c1e7b6c88412498ee18a0cbc0d8833b27d0a8ccb17113a50d419c97c",
+      "bytes": 55966
+    },
+    {
+      "file": "third_party/faudio/LICENSE",
+      "origin": "FAudio/LICENSE",
+      "sha256": "97e449932a800921e116105fb56353899dba5ebed41c5decf29afe8c5ad0af80",
+      "bytes": 1079
+    },
+    {
+      "file": "third_party/faudio/src/FAudio_platform_sdl3.c",
+      "origin": "OutlastAndroid/DXVK047/FAudio-source/src/FAudio_platform_sdl3.c",
+      "sha256": "0a933740db6265cbf37e17a0a44d7bd51b2cd1a909e6d5826bf0452072542aab",
+      "bytes": 23040
+    },
+    {
+      "file": "third_party/faudio/src/FAudio.c",
+      "origin": "OutlastAndroid/DXVK047/FAudio-source/src/FAudio.c",
+      "sha256": "5455a91f751b168fd6d7d1c1c977b1f443a65366053d66a9cc85d8cbae8e9630",
+      "bytes": 95735
+    },
+    {
+      "file": "third_party/faudio/src/FAudio_internal.c",
+      "origin": "OutlastAndroid/DXVK047/FAudio-source/src/FAudio_internal.c",
+      "sha256": "0d079c4401975196c0c108c15ecbff8c58fb70d3ca21fd1ac508ea53a35b9d1a",
+      "bytes": 56832
+    },
+    {
+      "file": "third_party/faudio/src/FAudio_internal.h",
+      "origin": "OutlastAndroid/DXVK047/FAudio-source/src/FAudio_internal.h",
+      "sha256": "8ba476fef33c74ebb839b5f63a4f93261ba1040f18661e72106212b41f2f3226",
+      "bytes": 26480
+    }
+  ],
+  "dependencies": {
+    "FAudio": {
+      "revision": "0c423758079863fc3044ba26dd00fc89c41f469e",
+      "tracked_changes": true
+    },
+    "SDL3": {
+      "revision": "4efb4a0d95e8187a77f2574d197e6843e483c5bf",
+      "tracked_changes": true
+    },
+    "DXVK": {
+      "revision": null,
+      "tracked_changes": null
+    }
+  },
+  "missing": [],
+  "blocked": []
+}
